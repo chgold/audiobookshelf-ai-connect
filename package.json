@@ -1,13 +1,31 @@
 {
   "name": "audiobookshelf-ai-connect",
-  "version": "1.1.0",
-  "description": "Audiobookshelf AI Connect — 31 read tools: libraries (5), items (10 incl. progress/chapters/podcast/continue/finished), series/authors/collections (6), users/sessions (4), playlists/notifications (3), system (3). Combined with Pro (25) = 56 tools per Plugin Tool Coverage Standard v1.",
+  "version": "2.0.0",
+  "description": "Audiobookshelf AI Connect \u2014 Goldnat Servio sidecar for Audiobookshelf (audiobooks and podcasts): read-only tools over its REST API (libraries, items, series, authors, collections, playlists, progress, podcast episodes). Read-only user key required, hide-lists for tags and libraries, every list rebuilt from the visible items. OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["audiobookshelf", "audiobooks", "podcasts", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "audiobookshelf",
+    "audiobooks",
+    "podcasts",
+    "ai",
+    "mcp",
+    "servio"
+  ],
   "author": "Gold Technology",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/chgold/audiobookshelf-ai-connect.git" },
-  "engines": { "node": ">=18" },
-  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/audiobookshelf-ai-connect.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
 }
